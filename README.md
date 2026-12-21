@@ -8,8 +8,7 @@ ok so basically:
 * **SW3:** backspace, only on the current input to prevent human error. if u wanna do a backspace on whatever ur typing with this abomination u gotta do `00001000`
 * **SSD1306 .91:** displays the current input
 
-previews!! |
-		  v
+previews!!
 
 ## assembly (not the language)
 ![assembly](screenshorts/assembly.png)
@@ -19,7 +18,7 @@ previews!! |
 (you know i wonder why schematics gotta look so frickin' ***BORING***)
 
 ## pcb
-![pcb](screenshort-pcb-inator.png)
+![pcb](screenshorts/screenshort-pcb-inator.png)
 axolotllotllotllotllotllotllotllotllotllotllotllotllotllotllotoltloltotlotlotltotltol
 
 **made with ❤️ for [hack club's](https://hackclub.com/)[Uplink YSWS](https://uplink.hackclub.com/)**
