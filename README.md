@@ -1,0 +1,27 @@
+(please refer to the [bom](BOM.md) for the bill of materials)
+
+# plutonyumm's binary to ascii converter macropad!!!
+this is more of an impractical keyboard but uhh ¯\\\_(ツ)\_/¯
+ok so basically:
+* **SW1:** 1
+* **SW2:** 0
+* **SW3:** backspace, only on the current input to prevent human error. if u wanna do a backspace on whatever ur typing with this abomination u gotta do `00001000`
+* **SSD1306 .91:** displays the current input
+
+previews!! |
+		  v
+
+## assembly (not the language)
+![assembly](screenshorts/assembly.png)
+
+## schematic
+![schematic](screenshorts/screenshort_schemotherapy.png)
+(you know i wonder why schematics gotta look so frickin' ***BORING***)
+
+## pcb
+![pcb](screenshort-pcb-inator.png)
+axolotllotllotllotllotllotllotllotllotllotllotllotllotllotllotoltloltotlotlotltotltol
+
+**made with ❤️ for [hack club's](https://hackclub.com/)[Uplink YSWS](https://uplink.hackclub.com/)**
+
+<sub>also this is my first kicad project so uhhhh pls pray for me that pcbway doesn't eff up</sub>
