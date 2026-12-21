@@ -21,6 +21,6 @@ previews!!
 ![pcb](screenshorts/screenshort-pcb-inator.png)
 axolotllotllotllotllotllotllotllotllotllotllotllotllotllotllotoltloltotlotlotltotltol
 
-**made with ❤️ for [hack club's](https://hackclub.com/)[Uplink YSWS](https://uplink.hackclub.com/)**
+**made with ❤️ for [hack club's](https://hackclub.com/) [Uplink YSWS](https://uplink.hackclub.com/)**
 
 <sub>also this is my first kicad project so uhhhh pls pray for me that pcbway doesn't eff up</sub>
