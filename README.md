@@ -3,8 +3,8 @@
 # plutonyumm's binary to ascii converter macropad!!!
 this is more of an impractical keyboard but uhh ¯\\\_(ツ)\_/¯
 ok so basically:
-* **SW1:** 1
-* **SW2:** 0
+* **SW1:** 0
+* **SW2:** 1
 * **SW3:** backspace, only on the current input to prevent human error. if u wanna do a backspace on whatever ur typing with this abomination u gotta do `00001000`
 * **SSD1306 .91:** displays the current input
 
