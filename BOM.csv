@@ -5,6 +5,6 @@ MX-compatible keycap,part,3,$0.00,$0.00,https://hackpad.hackclub.com/parts,hackp
 0.91 inch SSD1306 I2C OLED (128x32),part,1,$0.00,$0.00,https://hackpad.hackclub.com/parts,hackpad kit,grant
 custom PCB (2-layer),PCB,5,$0.40,$5,https://jlcpcb.com,JLCPCB,grant
 PCB shipping,shipping,,,$25.68,https://jlcpcb.com,JLCPCB,grant
-bottom case,3D printed,1,0,0,https://printlegion.hackclub.com/,printing legion,grant
-top case,3D printed,1,0,0,https://printlegion.hackclub.com/,printing legion,grant
-total,,,,$30.68,,,
+case (both .stl),3D printed,2,,$1.67,https://printlegion.hackclub.com/,printing legion,grant
+case shipping,shipping,,,$6.30,https://printlegion.hackclub.com/,printing legion,grant
+total,,,,$38.65,,,
