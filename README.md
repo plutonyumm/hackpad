@@ -1,4 +1,4 @@
-(please refer to the [bom](BOM.md) for the bill of materials)
+(please refer to the [bom](BOM.csv) for the bill of materials)
 
 # plutonyumm's binary to ascii converter macropad!!!
 this is more of an impractical keyboard but uhh ¯\\\_(ツ)\_/¯
